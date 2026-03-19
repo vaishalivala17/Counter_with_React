@@ -37,10 +37,10 @@ const OTPCountdown = () => {
         </p>
         
         <div className="otp-input-group">
-          <input type="text" maxLength={1} className="otp-input" />
-          <input type="text" maxLength={1} className="otp-input" />
-          <input type="text" maxLength={1} className="otp-input" />
-          <input type="text" maxLength={1} className="otp-input" />
+          <input type="text" maxLength={1} className="otp-input" id='form-input-1'/>
+          <input type="text" maxLength={1} className="otp-input" id='form-input-2'/>
+          <input type="text" maxLength={1} className="otp-input" id='form-input-3'/>
+          <input type="text" maxLength={1} className="otp-input" id='form-input-4'/>
         </div>
 
         <button className="verify-btn">Verify OTP</button>
